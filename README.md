@@ -24,13 +24,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/samuelmwangi729">
-    <img src="https://img.shields.io/badge/GitHub-samuelmwangi729-9FEF00?style=for-the-badge&logo=github&logoColor=050805&labelColor=050805" />
+  <a href="https://github.com/njuguna-mwangi">
+    <img src="https://img.shields.io/badge/GitHub-njuguna-mwangi-9FEF00?style=for-the-badge&logo=github&logoColor=050805&labelColor=050805" />
   </a>
   <a href="mailto:bh4534927@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-FFB020?style=for-the-badge&logo=gmail&logoColor=FFB020&labelColor=050805" />
   </a>
-  <a href="https://www.freelancer.com/u/samuelmwangi729">
+  <a href="https://www.freelancer.com/u/njuguna-mwangi">
     <img src="https://img.shields.io/badge/Freelancer-My%20Profile-9FEF00?style=for-the-badge&logo=freelancer&logoColor=9FEF00&labelColor=050805" />
   </a>
 </p>
@@ -244,12 +244,12 @@ I am particularly interested in:
 ## `// 08` GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=samuelmwangi729&show_icons=true&bg_color=050805&title_color=9FEF00&icon_color=FFB020&text_color=E8F0E0&border_color=9FEF00&border_radius=0" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuelmwangi729&layout=compact&bg_color=050805&title_color=9FEF00&text_color=E8F0E0&border_color=9FEF00&border_radius=0" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=njuguna-mwangi&show_icons=true&bg_color=050805&title_color=9FEF00&icon_color=FFB020&text_color=E8F0E0&border_color=9FEF00&border_radius=0" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=njuguna-mwangi&layout=compact&bg_color=050805&title_color=9FEF00&text_color=E8F0E0&border_color=9FEF00&border_radius=0" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=samuelmwangi729&background=050805&ring=9FEF00&fire=FFB020&currStreakNum=E8F0E0&currStreakLabel=9FEF00&sideNums=E8F0E0&sideLabels=AAB4BE&dates=AAB4BE&stroke=1D1506&border=FFB020&border_radius=0" />
+  <img src="https://streak-stats.demolab.com?user=njuguna-mwangi&background=050805&ring=9FEF00&fire=FFB020&currStreakNum=E8F0E0&currStreakLabel=9FEF00&sideNums=E8F0E0&sideLabels=AAB4BE&dates=AAB4BE&stroke=1D1506&border=FFB020&border_radius=0" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=9FEF00&height=2" width="100%" />
@@ -257,7 +257,7 @@ I am particularly interested in:
 ## `// 09` Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/samuelmwangi729/samuelmwangi729/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/njuguna-mwangi/njuguna-mwangi/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=9FEF00&height=2" width="100%" />
@@ -267,19 +267,19 @@ I am particularly interested in:
 I'm open to professional networking, collaboration, open-source contributions, cybersecurity research, and software development opportunities.
 
 <p align="center">
-  <a href="https://github.com/samuelmwangi729">
-    <img src="https://img.shields.io/badge/GitHub-samuelmwangi729-9FEF00?style=for-the-badge&logo=github&logoColor=050805&labelColor=050805" />
+  <a href="https://github.com/njuguna-mwangi">
+    <img src="https://img.shields.io/badge/GitHub-njuguna-mwangi-9FEF00?style=for-the-badge&logo=github&logoColor=050805&labelColor=050805" />
   </a>
   <a href="mailto:bh4534927@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-FFB020?style=for-the-badge&logo=gmail&logoColor=FFB020&labelColor=050805" />
   </a>
-  <a href="https://www.freelancer.com/u/samuelmwangi729">
+  <a href="https://www.freelancer.com/u/njuguna-mwangi">
     <img src="https://img.shields.io/badge/Freelancer-My%20Profile-9FEF00?style=for-the-badge&logo=freelancer&logoColor=9FEF00&labelColor=050805" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=samuelmwangi729&label=PROFILE%20VIEWS&color=9FEF00&style=flat-square&labelColor=050805" />
+  <img src="https://komarev.com/ghpvc/?username=njuguna-mwangi&label=PROFILE%20VIEWS&color=9FEF00&style=flat-square&labelColor=050805" />
 </p>
 
 <p align="center">
